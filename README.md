@@ -989,11 +989,11 @@ body {
 ```
 
 ## OUTPUT
-<img width="1907" height="1038" alt="image" src="https://github.com/user-attachments/assets/18a0bc84-8f5a-4c7c-9584-872c039d41ef" />
+![Output]<img width="1907" height="1038" alt="image" src="https://github.com/user-attachments/assets/18a0bc84-8f5a-4c7c-9584-872c039d41ef" />
 
-<img width="1901" height="1008" alt="image" src="https://github.com/user-attachments/assets/7281f251-f7cf-416d-9997-091c20053ad5" />
+![Output]<img width="1901" height="1008" alt="image" src="https://github.com/user-attachments/assets/7281f251-f7cf-416d-9997-091c20053ad5" />
 
-<img width="1918" height="1008" alt="image" src="https://github.com/user-attachments/assets/8f4234b1-4260-4f43-9f43-ad1313befd62" />
+![Output]<img width="1918" height="1008" alt="image" src="https://github.com/user-attachments/assets/8f4234b1-4260-4f43-9f43-ad1313befd62" />
 ## RESULT
 The program for creating Commercial Website using HTML and CSS is executed successfully.
 
